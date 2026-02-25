@@ -1,0 +1,117 @@
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Parcial1LWJ.FormularioEstudiante"
+    BackgroundColor="#EAF7F1">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="30" Spacing="30">
+
+            <!-- TÍTULO -->
+            <Label Text="REGISTRO DE ESTUDIANTE"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#231e5f"
+                   Margin="0,10,0,10"/>
+
+            <!-- CONTENEDOR PRINCIPAL -->
+            <Border BackgroundColor="White"
+                    Stroke="#231e5f"
+                    StrokeThickness="3"
+                    StrokeShape="RoundRectangle 25"
+                    Padding="30">
+
+                <VerticalStackLayout Spacing="20">
+
+                    <!-- Matrícula -->
+                    <Entry Placeholder="Matrícula"
+                           PlaceholderColor="Gray"
+                           TextColor="Black"
+                           Keyboard="Numeric"
+                           BackgroundColor="#F4F4F4"
+                           HeightRequest="55"/>
+
+                    <!-- Nombre -->
+                    <Entry Placeholder="Nombre"
+                           PlaceholderColor="Gray"
+                           TextColor="Black"
+                           BackgroundColor="#F4F4F4"
+                           HeightRequest="55"/>
+
+                    <!-- Apellidos -->
+                    <Entry Placeholder="Apellidos"
+                           PlaceholderColor="Gray"
+                           TextColor="Black"
+                           BackgroundColor="#F4F4F4"
+                           HeightRequest="55"/>
+
+                    <!-- Carrera -->
+                    <Picker Title="Seleccione la carrera"
+                            TitleColor="Gray"
+                            BackgroundColor="#F4F4F4"
+                            TextColor="Black"
+                            HeightRequest="55">
+                        <Picker.Items>
+                            <x:String>Ingeniería de Software</x:String>
+                            <x:String>Administración</x:String>
+                            <x:String>Contabilidad</x:String>
+                            <x:String>Marketing</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <!-- Fecha de nacimiento -->
+                    <DatePicker BackgroundColor="#F4F4F4"
+                                TextColor="Black"
+                                HeightRequest="55"/>
+
+                    <!-- Sexo -->
+                    <Label Text="Sexo"
+                           FontAttributes="Bold"
+                           FontSize="16"
+                           TextColor="#231e5f"
+                           Margin="0,15,0,5"/>
+
+                    <HorizontalStackLayout Spacing="60"
+                                           HorizontalOptions="Center">
+                        <RadioButton Content="Masculino"
+                                     TextColor="#231e5f"
+                                     GroupName="Sexo"/>
+                        <RadioButton Content="Femenino"
+                                     TextColor="#231e5f"
+                                     GroupName="Sexo"/>
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- BOTONES -->
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="25"
+                  Margin="0,10,0,30">
+
+                <Button Text="Aceptar"
+                        Grid.Column="0"
+                        BackgroundColor="#4bbb84"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        HeightRequest="60"
+                        CornerRadius="20"/>
+
+                <Button Text="Salir"
+                        Grid.Column="1"
+                        BackgroundColor="#231e5f"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        HeightRequest="60"
+                        CornerRadius="20"/>
+
+            </Grid>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
